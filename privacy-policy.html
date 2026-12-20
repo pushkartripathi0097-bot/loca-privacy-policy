@@ -39,16 +39,9 @@
       color: #cbd5e1;
       font-size: 15px;
     }
-    ul {
-      padding-left: 20px;
-    }
-    a {
-      color: #60a5fa;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
+    ul { padding-left: 20px; }
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
     .contact-box {
       background-color: #0f172a;
       border: 1px solid #334155;
@@ -73,48 +66,46 @@
 
     <h2>1. Information We Collect</h2>
     <ul>
-      <li><strong>Account Information:</strong> Basic details such as your name, email address, and account role (<strong>seller</strong> or <strong>purchaser</strong>). We do not use phone login authentication.</li>
-      <li><strong>Identity Verification Data:</strong> Unique Aadhaar verification details used solely to prevent duplicate accounts and maintain marketplace trust.</li>
-      <li><strong>Marketplace & Listing Data:</strong> Product listings, store details, order summaries, and preferences you submit within the app.</li>
-      <li><strong>Location Data:</strong> Venue and shop locations selected using the Google Maps Places API to help connect local sellers and purchasers.</li>
-      <li><strong>Payment Information:</strong> Monthly seller listing subscriptions are processed securely through <strong>Google Play Billing</strong>. We do not collect or store your credit/debit card or bank account details.</li>
+      <li><strong>Account & Sign-In Data:</strong> Information collected when you sign in via Google Sign-In, email, or phone number (such as name, email address, phone number, and authentication identifiers).</li>
+      <li><strong>Roles & Access Levels:</strong> Your selected mode (<strong>Purchaser</strong> or <strong>Seller</strong>) and authorized <strong>Admin</strong> controls used for moderation, support, and platform operations.</li>
+      <li><strong>Location Data:</strong> Approximate or precise location accessed to show nearby listings, local markets, and relevant venues.</li>
+      <li><strong>Photos & Media:</strong> Images/photos of items you select or capture to publish product listings in Seller mode.</li>
+      <li><strong>Listing & Billing Data:</strong> Product details, order/listing activity, free monthly quota tracking (up to <strong>2 free listings per month</strong>), and paid listing records (<strong>₹100 fee starting from the 3rd listing</strong>, processed via Google Play Billing / authorized payment flow without storing raw card/bank credentials on our servers).</li>
     </ul>
 
     <h2>2. How We Use Information</h2>
-    <p>We use the collected information strictly to:</p>
     <ul>
-      <li>Operate and maintain local marketplace features for sellers and purchasers.</li>
-      <li>Verify unique accounts and prevent fraud or duplicate registrations.</li>
-      <li>Display accurate store venues and local search results.</li>
-      <li>Process and verify subscriptions via Google Play Billing.</li>
-      <li>Provide customer support and improve app security and reliability.</li>
+      <li>Authenticate users and manage Purchaser, Seller, and Admin access.</li>
+      <li>Display local listings and location-relevant marketplace results.</li>
+      <li>Publish item photos and manage store catalogs.</li>
+      <li>Track monthly free listing limits (2 free listings/month) and process paid listing fees (₹100 from the 3rd listing onward).</li>
+      <li>Prevent fraud, enforce platform rules, and provide customer support.</li>
     </ul>
-    <p>We do <strong>not</strong> sell or rent your personal data to third parties.</p>
+    <p>We do <strong>not</strong> sell your personal data to third parties.</p>
 
     <h2>3. Third-Party Services</h2>
-    <p>Loca uses trusted third-party services that may process data according to their own privacy policies:</p>
     <ul>
-      <li><strong>Supabase</strong> (Backend database and authentication)</li>
-      <li><strong>Google Maps Platform / Places API</strong> (Location and venue selection)</li>
-      <li><strong>Google Play Billing</strong> (In-app subscription payments)</li>
+      <li><strong>Firebase</strong> (Authentication, database, and storage services used by the app)</li>
+      <li><strong>Google Sign-In / Google Maps Platform</strong> (Sign-in and location features)</li>
+      <li><strong>Google Play Billing / Payment Infrastructure</strong> (Paid listing transactions)</li>
     </ul>
 
-    <h2>4. Data Retention & Security</h2>
-    <p>We retain your information only as long as your account is active or as needed to provide services and comply with legal obligations. We use secure cloud infrastructure and encrypted connections (HTTPS) to protect your data.</p>
+    <h2>4. Permissions & User Controls</h2>
+    <p>You can manage Location, Camera/Photos, and notifications anytime from your Android device settings. Disabling a permission may limit features like nearby discovery or uploading item photos.</p>
 
-    <h2>5. Account & Data Deletion</h2>
-    <p>You can request the update or permanent deletion of your account and associated personal data at any time by emailing us with the subject line <strong>"Data Deletion Request"</strong> and your registered email address. Verified requests are processed within 30 days.</p>
+    <h2>5. Data Retention & Deletion</h2>
+    <p>We keep data while your account is active or as required for security, billing records, and legal compliance. To request account or data deletion, email us with subject <strong>"Data Deletion Request"</strong> and your registered email/phone number.</p>
 
     <h2>6. Children's Privacy</h2>
-    <p>Loca is not intended for children under the age of 13. We do not knowingly collect personal information from children.</p>
+    <p>Loca is not intended for children under 13. We do not knowingly collect personal information from children.</p>
 
     <h2>7. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
+    <p>Updates will be posted on this page with a revised effective date.</p>
 
     <h2>8. Contact & Support</h2>
     <div class="contact-box">
       <p style="margin: 4px 0;"><strong>Operator:</strong> Pushkar Tripathi (Loca)</p>
-      <p style="margin: 4px 0;"><strong>Email:</strong> <a href="mailto:your-real-email@gmail.com">pushkartripathi0097@gmail.com</a></p>
+      <p style="margin: 4px 0;"><strong>Email:</strong> <a href="mailto:your-real-email@gmail.com">your-real-email@gmail.com</a></p>
       <p style="margin: 4px 0;"><strong>Phone:</strong> +91-6388641521</p>
       <p style="margin: 4px 0;"><strong>Location:</strong> Uttar Pradesh, India</p>
     </div>
